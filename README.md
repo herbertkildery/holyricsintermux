@@ -496,7 +496,7 @@ proot-distro login "$DISTRO" --shared-tmp -- bash -c '
 | Holyrics | 2.30.0 (Linux) |
 | Ubuntu (proot-distro) | 26.04, aarch64 |
 | JDK | Java 8 com JavaFX (BellSoft Liberica Full ou Azul Zulu FX), aarch64 |
-| Aparelho e versão do Android | _preencha aqui_ |
+| Aparelho e versão do Android | Tablet AJ-C57 Android 13 |
 
 ## Estrutura do repositório
 
