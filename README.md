@@ -79,13 +79,13 @@ Android
 
 ```bash
 pkg install -y git
-git clone https://github.com/SEU_USUARIO/holyrics-termux.git
+git clone https://github.com/herbertkildery/holyrics-termux.git
 cd holyrics-termux
 bash install-termux.sh
 ```
 
 > [!NOTE]
-> Troque `SEU_USUARIO` pelo seu usuário do GitHub. O processo leva um bom tempo, dependendo da conexão, porque baixa o Ubuntu, o XFCE, o JDK e o instalador do Holyrics.
+> O processo leva um bom tempo, dependendo da conexão, porque baixa o Ubuntu, o XFCE, o JDK e o instalador do Holyrics.
 
 Sem copiar o repositório, também funciona colocar os três arquivos `.sh` numa mesma pasta (veja [Scripts completos](#scripts-completos)) e rodar `bash install-termux.sh`.
 
